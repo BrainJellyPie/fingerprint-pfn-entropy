@@ -1,6 +1,8 @@
 """Locations of the input data, intermediate files, trained models and third-party code.
 DATA, WORK and THIRD_PARTY can be set with the environment variables FPPFN_DATA, FPPFN_WORK and FPPFN_THIRD_PARTY."""
+
 import os, pathlib
+
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATA = os.environ.get("FPPFN_DATA", str(ROOT / "data"))
 WORK = os.environ.get("FPPFN_WORK", str(ROOT / "work"))
